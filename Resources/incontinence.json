@@ -1,0 +1,42 @@
+[
+    {
+        "id": 600,
+        "name": "Always Feminine Pads",
+        "unit": "regular 32ct",
+        "walmart": 8.97,
+        "target": 9.99,
+        "smiths": 9.99,
+        "albertsons": 9.99,
+        "quantity": 0
+    },
+    {
+        "id": 601,
+        "name": "Tampax Tampons R",
+        "unit": "50 ct",
+        "walmart": 10.47,
+        "target": 10.49,
+        "smiths": 12.79,
+        "albertsons": 12.99,
+        "quantity": 0
+    },
+    {
+        "id": 602,
+        "name": "Flushable Wipes",
+        "unit": "3 pk",
+        "walmart": 3.29,
+        "target": 5.29,
+        "smiths": 3.00,
+        "albertsons": 5.99,
+        "quantity": 0
+    },
+    {
+        "id": 603,
+        "name": "Dude Wipes",
+        "unit": "3 pk",
+        "walmart": 11.28,
+        "target": 11.29,
+        "smiths": 10.47,
+        "albertsons": 10.99,
+        "quantity": 0
+    }
+]

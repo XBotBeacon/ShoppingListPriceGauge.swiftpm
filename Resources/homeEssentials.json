@@ -1,0 +1,282 @@
+[
+    {
+        "id": 500,
+        "name": "Gain Liquid Detergent",
+        "unit": "per bottle",
+        "walmart": 5.44,
+        "target": 9.99,
+        "smiths": 5.99,
+        "albertsons": 8.49,
+        "quantity": 0
+    },
+    {
+        "id": 501,
+        "name": "OxiClean Stain Remover",
+        "unit": "per tub",
+        "walmart": 9.28,
+        "target": 10.49,
+        "smiths": 9.99,
+        "albertsons": 10.49,
+        "quantity": 0
+    },
+    {
+        "id": 502,
+        "name": "Tide Liquid Detergent",
+        "unit": "per 84oz bottle",
+        "walmart": 12.97,
+        "target": 12.99,
+        "smiths": 12.99,
+        "albertsons": 12.99,
+        "quantity": 0
+    },
+    {
+        "id": 503,
+        "name": "Tide Pods",
+        "unit": "per tub",
+        "walmart": 12.97,
+        "target": 12.99,
+        "smiths": 12.99,
+        "albertsons": 12.99,
+        "quantity": 0
+    },
+    {
+        "id": 504,
+        "name": "Clorox Wipes",
+        "unit": "per three pack",
+        "walmart": 12.78,
+        "target": 12.99,
+        "smiths": 13.99,
+        "albertsons": 15.49,
+        "quantity": 0
+    },
+    {
+        "id": 505,
+        "name": "Clorox Surface Cleaner",
+        "unit": "per bottle",
+        "walmart": 4.88,
+        "target": 4.89,
+        "smiths": 5.49,
+        "albertsons": 5.49,
+        "quantity": 0
+    },
+    {
+        "id": 506,
+        "name": "Lysol Disinfectant Spray",
+        "unit": "per 19oz bottle",
+        "walmart": 7.97,
+        "target": 7.69,
+        "smiths": 9.49,
+        "albertsons": 9.49,
+        "quantity": 0
+    },
+    {
+        "id": 507,
+        "name": "Generic Dish Soap",
+        "unit": "per 12oz bottle",
+        "walmart": 2.46,
+        "target": 3.79,
+        "smiths": 2.99,
+        "albertsons": 2.45,
+        "quantity": 0
+    },
+    {
+        "id": 508,
+        "name": "Dawn Dish Soap",
+        "unit": "per 18oz bottle",
+        "walmart": 2.94,
+        "target": 2.99,
+        "smiths": 3.49,
+        "albertsons": 4.49,
+        "quantity": 0
+    },
+    {
+        "id": 509,
+        "name": "Cascade Dishwasher Pod",
+        "unit": "per 62 pacs",
+        "walmart": 22.94,
+        "target": 22.99,
+        "smiths": 24.99,
+        "albertsons": 22.99,
+        "quantity": 0
+    },
+    {
+        "id": 501,
+        "name": "Paper Plates",
+        "unit": "per 100",
+        "walmart": 5.96,
+        "target": 5.99,
+        "smiths": 6.99,
+        "albertsons": 6.49,
+        "quantity": 0
+    },
+    {
+        "id": 511,
+        "name": "Plastic Cups",
+        "unit": "per 50",
+        "walmart": 5.28,
+        "target": 5.62,
+        "smiths": 4.99,
+        "albertsons": 4.99,
+        "quantity": 0
+    },
+    {
+        "id": 512,
+        "name": "Generic Paper Towles",
+        "unit": "per pack of two",
+        "walmart": 2.38,
+        "target": 1.49,
+        "smiths": 2.5,
+        "albertsons": 3.50,
+        "quantity": 0
+    },
+    {
+        "id": 513,
+        "name": "Bounty Paper Towels",
+        "unit": "per pack of two",
+        "walmart": 6.97,
+        "target": 6.99,
+        "smiths": 8.99,
+        "albertsons": 8.49,
+        "quantity": 0
+    },
+    {
+        "id": 514,
+        "name": "Generic Toilet Paper",
+        "unit": "per twelve",
+        "walmart": 9.98,
+        "target": 12.99,
+        "smiths": 6.99,
+        "albertsons": 9.99,
+        "quantity": 0
+    },
+    {
+        "id": 515,
+        "name": "Charmin Toilet Paper",
+        "unit": "per twelve",
+        "walmart": 13.24,
+        "target": 14.99,
+        "smiths": 14.99,
+        "albertsons": 15.99,
+        "quantity": 0
+    },
+    {
+        "id": 516,
+        "name": "Hefty Trash Bag",
+        "unit": "per 40",
+        "walmart": 8.54,
+        "target": 8.99,
+        "smiths": 9.49,
+        "albertsons": 9.99,
+        "quantity": 0
+    },
+    {
+        "id": 517,
+        "name": "Glad Trash Bag",
+        "unit": "per 40",
+        "walmart": 9.97,
+        "target": 12.79,
+        "smiths": 9.99,
+        "albertsons": 11.49,
+        "quantity": 0
+    },
+    {
+        "id": 518,
+        "name": "Ziploc Gallon",
+        "unit": "per 80",
+        "walmart": 9.98,
+        "target": 13.99,
+        "smiths": 9.99,
+        "albertsons": 13.99,
+        "quantity": 0
+    },
+    {
+        "id": 519,
+        "name": "Ziplock Sandwhich",
+        "unit": "per 100",
+        "walmart": 2.28,
+        "target": 3.99,
+        "smiths": 5.49,
+        "albertsons": 5.99,
+        "quantity": 0
+    },
+    {
+        "id": 520,
+        "name": "Downy Laundry Beads",
+        "unit": "24 oz bottle",
+        "walmart": 14.00,
+        "target": 15.99,
+        "smiths": 16.99,
+        "albertsons": 16.99,
+        "quantity": 0
+    },
+    {
+        "id": 521,
+        "name": "Febreeze Fabric Refreshener",
+        "unit": "23.6 oz bottle",
+        "walmart": 5.48,
+        "target": 6.99,
+        "smiths": 6.49,
+        "albertsons": 5.99,
+        "quantity": 0
+    },
+    {
+        "id": 522,
+        "name": "Kleenex",
+        "unit": "pack of 60",
+        "walmart": 4.30,
+        "target": 1.79,
+        "smiths": 2.19,
+        "albertsons": 2.69,
+        "quantity": 0
+    },
+    {
+        "id": 523,
+        "name": "Lysol Fabric Sanitizer",
+        "unit": "per 90oz bottle",
+        "walmart": 12.97,
+        "target": 13.49,
+        "smiths": 14.99,
+        "albertsons": 12.99,
+        "quantity": 0
+    },
+    {
+        "id": 524,
+        "name": "Bounce Fabric Softener",
+        "unit": "per 160 sheets",
+        "walmart": 6.77,
+        "target": 7.69,
+        "smiths": 9.99,
+        "albertsons": 6.99,
+        "quantity": 0
+    },
+    {
+        "id": 525,
+        "name": "Gain Fabric Softener",
+        "unit": "100oz bottle",
+        "walmart": 9.94,
+        "target": 9.99,
+        "smiths": 10.99,
+        "albertsons": 13.49,
+        "quantity": 0
+    },
+    {
+        "id": 526,
+        "name": "Snuggle Fabric Softener",
+        "unit": "111oz bottle",
+        "walmart": 8.97,
+        "target": 8.49,
+        "smiths": 11.99,
+        "albertsons": 12.99,
+        "quantity": 0
+    },
+    {
+        "id": 527,
+        "name": "Reynolds Wrap",
+        "unit": "per 75sqft",
+        "walmart": 4.48,
+        "target": 4.49,
+        "smiths": 5.29,
+        "albertsons": 4.99,
+        "quantity": 0
+    }
+]

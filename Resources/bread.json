@@ -1,0 +1,112 @@
+[
+    {
+        "id": 0,
+        "name": "King's Hawaiian Rolls",
+        "unit": "per 12ct",
+        "walmart": 4.68,
+        "target": 4.69,
+        "smiths": 3.99,
+        "albertsons": 4.49,
+        "quantity": 0
+    },
+    {
+        "id": 1,
+        "name": "Generic White Bread",
+        "unit": "20oz loaf",
+        "walmart": 1.42,
+        "target": 1.49,
+        "smiths": 1.99,
+        "albertsons": 1.99,
+        "quantity": 0
+    },
+    {
+        "id": 2,
+        "name": "Wonder White Bread",
+        "unit": "20oz loaf",
+        "walmart": 2.92,
+        "target": 3.04,
+        "smiths": 3.29,
+        "albertsons": 2.5,
+        "quantity": 0
+    },
+    {
+        "id": 3,
+        "name": "Sara Lee White Bread",
+        "unit": "20oz loaf",
+        "walmart": 2.5,
+        "target": 3.29,
+        "smiths": 2.99,
+        "albertsons": 4.49,
+        "quantity": 0
+    },
+    {
+        "id": 4,
+        "name": "Baguette",
+        "unit": "10oz baguette",
+        "walmart": 1.97,
+        "target": 2.49,
+        "smiths": 1.49,
+        "albertsons": 2.49,
+        "quantity": 0
+    },
+    {
+        "id": 5,
+        "name": "Wonder Hot Dog Bun",
+        "unit": "8ct",
+        "walmart": 2.87,
+        "target": 2.69,
+        "smiths": 3.49,
+        "albertsons": 2.5,
+        "quantity": 0
+    },
+    {
+        "id": 6,
+        "name": "Wonder Burger Bun",
+        "unit": "8ct",
+        "walmart": 2.87,
+        "target": 2.69,
+        "smiths": 2.99,
+        "albertsons": 2.5,
+        "quantity": 0
+    },
+    {
+        "id": 7,
+        "name": "Generic Hot Dog Bun",
+        "unit": "8ct",
+        "walmart": 1.46,
+        "target": 1.59,
+        "smiths": 1.79,
+        "albertsons": 1.69,
+        "quantity": 0
+    },
+    {
+        "id": 8,
+        "name": "Generic Burger Bun",
+        "unit": "8ct",
+        "walmart": 1.46,
+        "target": 1.49,
+        "smiths": 1.69,
+        "albertsons": 1.69,
+        "quantity": 0
+    },
+    {
+        "id": 9,
+        "name": "Brioche Hot Dog Bun",
+        "unit": "8ct",
+        "walmart": 3.67,
+        "target": 3.89,
+        "smiths": 4.29,
+        "albertsons": 4.99,
+        "quantity": 0
+    },
+    {
+        "id": 10,
+        "name": "Brioche Burger Bun",
+        "unit": "8ct",
+        "walmart": 3.67,
+        "target": 3.89,
+        "smiths": 4.99,
+        "albertsons": 4.99,
+        "quantity": 0
+    }
+]

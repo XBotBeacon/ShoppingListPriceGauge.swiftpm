@@ -1,0 +1,192 @@
+[
+    {
+        "id": 400,
+        "name": "Gala Apples",
+        "unit": "per apple",
+        "walmart": 0.74,
+        "target": 0.79,
+        "smiths": 0.70,
+        "albertsons": 1.00,
+        "quantity": 0
+    },
+    {
+        "id": 401,
+        "name": "Banana",
+        "unit": "per banana",
+        "walmart": 0.26,
+        "target": 0.29,
+        "smiths": 0.25,
+        "albertsons": 0.19,
+        "quantity": 0
+    },
+    {
+        "id": 402,
+        "name": "Blackberries",
+        "unit": "per 12oz container",
+        "walmart": 4.14,
+        "target": 4.39,
+        "smiths": 5.98,
+        "albertsons": 6.99,
+        "quantity": 0
+    },
+    {
+        "id": 403,
+        "name": "Blueberry",
+        "unit": "per 18oz container",
+        "walmart": 4.84,
+        "target": 4.39,
+        "smiths": 5.99,
+        "albertsons": 7.99,
+        "quantity": 0
+    },
+    {
+        "id": 404,
+        "name": "Cantaloupe",
+        "unit": "per cantaloupe",
+        "walmart": 3.12,
+        "target": 3.39,
+        "smiths": 3.49,
+        "albertsons": 3.99,
+        "quantity": 0
+    },
+    {
+        "id": 405,
+        "name": "Cherries",
+        "unit": "per pound",
+        "walmart": 5.99,
+        "target": 5.99,
+        "smiths": 5.99,
+        "albertsons": 5.99,
+        "quantity": 0
+    },
+    {
+        "id": 406,
+        "name": "Clementine",
+        "unit": "per pound",
+        "walmart": 1.32,
+        "target": 1.33,
+        "smiths": 1.66,
+        "albertsons": 2.00,
+        "quantity": 0
+    },
+    {
+        "id": 407,
+        "name": "Green Grapes",
+        "unit": "per pound",
+        "walmart": 2.37,
+        "target": 2.66,
+        "smiths": 2.69,
+        "albertsons": 3.99,
+        "quantity": 0
+    },
+    {
+        "id": 408,
+        "name": "Grapefruit",
+        "unit": "per grapefruit",
+        "walmart": 1.18,
+        "target": 1.29,
+        "smiths": 1.39,
+        "albertsons": 1.49,
+        "quantity": 0
+    },
+    {
+        "id": 409,
+        "name": "Kiwi",
+        "unit": "per pound",
+        "walmart": 2.84,
+        "target": 2.99,
+        "smiths": 2.99,
+        "albertsons": 4.99,
+        "quantity": 0
+    },
+    {
+        "id": 410,
+        "name": "Grapefruit",
+        "unit": "per grapefruit",
+        "walmart": 1.18,
+        "target": 1.29,
+        "smiths": 1.39,
+        "albertsons": 1.49,
+        "quantity": 0
+    },
+    {
+        "id": 411,
+        "name": "Lime",
+        "unit": "per lime",
+        "walmart": 0.25,
+        "target": 0.39,
+        "smiths": 0.50,
+        "albertsons": 0.50,
+        "quantity": 0
+    },
+    {
+        "id": 412,
+        "name": "Mango",
+        "unit": "per mango",
+        "walmart": 1.06,
+        "target": 0.99,
+        "smiths": 1.67,
+        "albertsons": 1.49,
+        "quantity": 0
+    },
+    {
+        "id": 413,
+        "name": "Orange",
+        "unit": "per pound",
+        "walmart": 1.32,
+        "target": 1.25,
+        "smiths": 1.66,
+        "albertsons": 1.99,
+        "quantity": 0
+    },
+    {
+        "id": 414,
+        "name": "Pear",
+        "unit": "per pear",
+        "walmart": 1.38,
+        "target": 1.29,
+        "smiths": 1.39,
+        "albertsons": 1.49,
+        "quantity": 0
+    },
+    {
+        "id": 415,
+        "name": "Grapefruit",
+        "unit": "per grapefruit",
+        "walmart": 1.38,
+        "target": 1.28,
+        "smiths": 1.41,
+        "albertsons": 1.25,
+        "quantity": 0
+    },
+    {
+        "id": 416,
+        "name": "Raspberries",
+        "unit": "per 12oz container",
+        "walmart": 6.54,
+        "target": 7.59,
+        "smiths": 7.98,
+        "albertsons": 5.99,
+        "quantity": 0
+    },
+    {
+        "id": 417,
+        "name": "Strawberries",
+        "unit": "per pound",
+        "walmart": 2.82,
+        "target": 3.99,
+        "smiths": 4.49,
+        "albertsons": 4.99,
+        "quantity": 0
+    },
+    {
+        "id": 418,
+        "name": "Mini Watermelon",
+        "unit": "per watermelon",
+        "walmart": 4.18,
+        "target": 4.49,
+        "smiths": 4.49,
+        "albertsons": 4.99,
+        "quantity": 0
+    }
+]

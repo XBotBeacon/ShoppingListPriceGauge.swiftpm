@@ -1,0 +1,242 @@
+[
+    {
+        "id": 700,
+        "name": "Butterball Turkey",
+        "unit": "per turkey",
+        "walmart": 10.86,
+        "target": 15.8,
+        "smiths": 9.99,
+        "albertsons": 9.99,
+        "quantity": 0
+    },
+    {
+        "id": 701,
+        "name": "Ground Turkey",
+        "unit": "per pound",
+        "walmart": 4.42,
+        "target": 3.99,
+        "smiths": 3.99,
+        "albertsons": 3.99,
+        "quantity": 0
+    },
+    {
+        "id": 702,
+        "name": "Whole Ham",
+        "unit": "per pound",
+        "walmart": 24.8,
+        "target": 17.47,
+        "smiths": 22.81,
+        "albertsons": 14.9,
+        "quantity": 0
+    },
+    {
+        "id": 703,
+        "name": "Sliced Ham",
+        "unit": "per pound",
+        "walmart": 5.93,
+        "target": 4.69,
+        "smiths": 4.99,
+        "albertsons": 4.99,
+        "quantity": 0
+    },
+    {
+        "id": 704,
+        "name": "Ground Beef",
+        "unit": "per pound",
+        "walmart": 6.19,
+        "target": 6.49,
+        "smiths": 5.49,
+        "albertsons": 7.49,
+        "quantity": 0
+    },
+    {
+        "id": 705,
+        "name": "Grass Fed Ground Beef",
+        "unit": "per pound",
+        "walmart": 7.97,
+        "target": 7.99,
+        "smiths": 7.99,
+        "albertsons": 7.99,
+        "quantity": 0
+    },
+    {
+        "id": 706,
+        "name": "Ribeye Steak",
+        "unit": "per pound",
+        "walmart": 16.97,
+        "target": 15.49,
+        "smiths": 15.99,
+        "albertsons": 15.99,
+        "quantity": 0
+    },
+    {
+        "id": 707,
+        "name": "New York Strip",
+        "unit": "per pound",
+        "walmart": 13.97,
+        "target": 14.39,
+        "smiths": 14.99,
+        "albertsons": 14.99,
+        "quantity": 0
+    },
+    {
+        "id": 708,
+        "name": "Ground Lamb",
+        "unit": "per pound",
+        "walmart": 6.88,
+        "target": 9.99,
+        "smiths": 9.99,
+        "albertsons": 9.99,
+        "quantity": 0
+    },
+    {
+        "id": 709,
+        "name": "Lamb Chop",
+        "unit": "per pound",
+        "walmart": 9.98,
+        "target": 8.39,
+        "smiths": 7.19,
+        "albertsons": 7.49,
+        "quantity": 0
+    },
+    {
+        "id": 710,
+        "name": "Chicken Breast",
+        "unit": "per pound",
+        "walmart": 2.67,
+        "target": 2.69,
+        "smiths": 2.99,
+        "albertsons": 2.49,
+        "quantity": 0
+    },
+    {
+        "id": 711,
+        "name": "Chicken Thigh",
+        "unit": "per pound",
+        "walmart": 3.48,
+        "target": 2.79,
+        "smiths": 3.79,
+        "albertsons": 2.99,
+        "quantity": 0
+    },
+    {
+        "id": 712,
+        "name": "Chicken Tenderloin",
+        "unit": "per pound",
+        "walmart": 3.94,
+        "target": 4.99,
+        "smiths": 4.49,
+        "albertsons": 6.19,
+        "quantity": 0
+    },
+    {
+        "id": 713,
+        "name": "Chicken Drunbsticks",
+        "unit": "per pound",
+        "walmart": 1.19,
+        "target": 1.39,
+        "smiths": 1.29,
+        "albertsons": 1.69,
+        "quantity": 0
+    },
+    {
+        "id": 714,
+        "name": "Whole Chicken",
+        "unit": "per chicken",
+        "walmart": 5.97,
+        "target": 6.49,
+        "smiths": 7.99,
+        "albertsons": 7.48,
+        "quantity": 0
+    },
+    {
+        "id": 715,
+        "name": "Shrimp Tail",
+        "unit": "per ~30",
+        "walmart": 8.98,
+        "target": 7.99,
+        "smiths": 6.99,
+        "albertsons": 6.99,
+        "quantity": 0
+    },
+    {
+        "id": 716,
+        "name": "Pork Loin",
+        "unit": "per pound",
+        "walmart": 4.24,
+        "target": 5.99,
+        "smiths": 5,
+        "albertsons": 3.99,
+        "quantity": 0
+    },
+    {
+        "id": 717,
+        "name": "Pork Ribs",
+        "unit": "per pound",
+        "walmart": 3.84,
+        "target": 6.99,
+        "smiths": 3.99,
+        "albertsons": 4.99,
+        "quantity": 0
+    },
+    {
+        "id": 718,
+        "name": "Pork Sausage",
+        "unit": "per sausage",
+        "walmart": 3.98,
+        "target": 3.99,
+        "smiths": 5.49,
+        "albertsons": 4.99,
+        "quantity": 0
+    },
+    {
+        "id": 719,
+        "name": "Beef Sausage",
+        "unit": "per 12oz",
+        "walmart": 4.46,
+        "target": 3.99,
+        "smiths": 4.99,
+        "albertsons": 4.99,
+        "quantity": 0
+    },
+    {
+        "id": 720,
+        "name": "Chicken Sausage",
+        "unit": "per 12oz",
+        "walmart": 4.66,
+        "target": 4.99,
+        "smiths": 5.49,
+        "albertsons": 5.49,
+        "quantity": 0
+    },
+    {
+        "id": 721,
+        "name": "Impossible Ground Beef",
+        "unit": "per pound",
+        "walmart": 9.04,
+        "target": 9.32,
+        "smiths": 7.99,
+        "albertsons": 11.99,
+        "quantity": 0
+    },
+    {
+        "id": 722,
+        "name": "Chicken Nuggets",
+        "unit": "per 24oz",
+        "walmart": 6.46,
+        "target": 6.99,
+        "smiths": 6.99,
+        "albertsons": 6.99,
+        "quantity": 0
+    },
+    {
+        "id": 723,
+        "name": "Veggie Burger Patties",
+        "unit": "per pack",
+        "walmart": 7.89,
+        "target": 4.59,
+        "smiths": 7.99,
+        "albertsons": 6.99,
+        "quantity": 0
+    }
+]

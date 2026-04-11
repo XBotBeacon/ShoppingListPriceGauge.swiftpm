@@ -1,0 +1,282 @@
+[
+    {
+        "id": 900,
+        "name": "White Rice",
+        "unit": "five pound bag",
+        "walmart": 3.34,
+        "target": 3.59,
+        "smiths": 3.79,
+        "albertsons": 5.29,
+        "quantity": 0
+    },
+    {
+        "id": 901,
+        "name": "Campbell's Soup",
+        "unit": "per can",
+        "walmart": 1.26,
+        "target": 1.39,
+        "smiths": 1.39,
+        "albertsons": 1.49,
+        "quantity": 0
+    },
+    {
+        "id": 902,
+        "name": "Generic Pasta Sauce",
+        "unit": "24oz jar",
+        "walmart": 1.67,
+        "target": 1.69,
+        "smiths": 1.67,
+        "albertsons": 2.79,
+        "quantity": 0
+    },
+    {
+        "id": 903,
+        "name": "Carbone Pasta Sauce",
+        "unit": "24oz jar",
+        "walmart": 7.97,
+        "target": 8.49,
+        "smiths": 7.99,
+        "albertsons": 11.79,
+        "quantity": 0
+    },
+    {
+        "id": 904,
+        "name": "Prego Pasta Sauce",
+        "unit": "24oz jar",
+        "walmart": 2.48,
+        "target": 2.59,
+        "smiths": 2.79,
+        "albertsons": 3.29,
+        "quantity": 0
+    },
+    {
+        "id": 905,
+        "name": "Generic Alfredo Sauce",
+        "unit": "16oz jar",
+        "walmart": 1.82,
+        "target": 1.89,
+        "smiths": 1.99,
+        "albertsons": 2.99,
+        "quantity": 0
+    },
+    {
+        "id": 906,
+        "name": "Prego Alfredo Sauce",
+        "unit": "14.5oz jar",
+        "walmart": 2.48,
+        "target": 2.69,
+        "smiths": 2.79,
+        "albertsons": 3.29,
+        "quantity": 0
+    },
+    {
+        "id": 907,
+        "name": "Carbone Alfredo",
+        "unit": "15oz jar",
+        "walmart": 7.97,
+        "target": 8.29,
+        "smiths": 8.59,
+        "albertsons": 8.59,
+        "quantity": 0
+    },
+    {
+        "id": 908,
+        "name": "Mission Tortillas",
+        "unit": "10 count",
+        "walmart": 2.78,
+        "target": 2.89,
+        "smiths": 2.5,
+        "albertsons": 2.49,
+        "quantity": 0
+    },
+    {
+        "id": 909,
+        "name": "Generic Peanut Butter",
+        "unit": "16oz jar",
+        "walmart": 1.94,
+        "target": 1.99,
+        "smiths": 1.99,
+        "albertsons": 1.99,
+        "quantity": 0
+    },
+    {
+        "id": 910,
+        "name": "Skippy Peanut Butter",
+        "unit": "16.3oz jar",
+        "walmart": 2.98,
+        "target": 2.99,
+        "smiths": 3.49,
+        "albertsons": 3.29,
+        "quantity": 0
+    },
+    {
+        "id": 911,
+        "name": "Jif Peanut Butter",
+        "unit": "16oz jar",
+        "walmart": 2.8,
+        "target": 3.19,
+        "smiths": 3.29,
+        "albertsons": 3.29,
+        "quantity": 0
+    },
+    {
+        "id": 912,
+        "name": "Generic Jelly",
+        "unit": "30oz jar",
+        "walmart": 2.74,
+        "target": 1.99,
+        "smiths": 2.99,
+        "albertsons": 2.99,
+        "quantity": 0
+    },
+    {
+        "id": 913,
+        "name": "Welches Jelly",
+        "unit": "30oz jar",
+        "walmart": 2.97,
+        "target": 2.99,
+        "smiths": 3.49,
+        "albertsons": 3.79,
+        "quantity": 0
+    },
+    {
+        "id": 914,
+        "name": "Tabasco",
+        "unit": "5oz bottle",
+        "walmart": 3.56,
+        "target": 3.59,
+        "smiths": 3.99,
+        "albertsons": 3.99,
+        "quantity": 0
+    },
+    {
+        "id": 915,
+        "name": "French's Mustard",
+        "unit": "8oz bottle",
+        "walmart": 1.38,
+        "target": 1.49,
+        "smiths": 2.19,
+        "albertsons": 1.99,
+        "quantity": 0
+    },
+    {
+        "id": 916,
+        "name": "Heinz Ketchup",
+        "unit": "20oz bottle",
+        "walmart": 2.97,
+        "target": 3.19,
+        "smiths": 3.99,
+        "albertsons": 4.79,
+        "quantity": 0
+    },
+    {
+        "id": 917,
+        "name": "Sweet Baby Ray's BBQ Sauce",
+        "unit": "18oz bottle",
+        "walmart": 2.28,
+        "target": 2.49,
+        "smiths": 2.59,
+        "albertsons": 2.99,
+        "quantity": 0
+    },
+    {
+        "id": 918,
+        "name": "Generic Mayo",
+        "unit": "30oz jar",
+        "walmart": 3.38,
+        "target": 3.59,
+        "smiths": 3.99,
+        "albertsons": 3.49,
+        "quantity": 0
+    },
+    {
+        "id": 919,
+        "name": "Best Foods Mayo",
+        "unit": "15oz jar",
+        "walmart": 3.98,
+        "target": 4.29,
+        "smiths": 4.59,
+        "albertsons": 5.99,
+        "quantity": 0
+    },
+    {
+        "id": 920,
+        "name": "A.1. Sauce",
+        "unit": "10oz bottle",
+        "walmart": 4.97,
+        "target": 4.79,
+        "smiths": 5.49,
+        "albertsons": 7.29,
+        "quantity": 0
+    },
+    {
+        "id": 921,
+        "name": "Generic Worcestershire",
+        "unit": "10oz bottle",
+        "walmart": 1.12,
+        "target": 2.99,
+        "smiths": 1.69,
+        "albertsons": 3.99,
+        "quantity": 0
+    },
+    {
+        "id": 922,
+        "name": "Generic Penne",
+        "unit": "16oz box",
+        "walmart": 0.98,
+        "target": 0.99,
+        "smiths": 1.25,
+        "albertsons": 1.39,
+        "quantity": 0
+    },
+    {
+        "id": 923,
+        "name": "Generic Spaghetti",
+        "unit": "16oz box",
+        "walmart": 0.98,
+        "target": 0.99,
+        "smiths": 1.25,
+        "albertsons": 1.39,
+        "quantity": 0
+    },
+    {
+        "id": 924,
+        "name": "Generic Rigatoni",
+        "unit": "16oz box",
+        "walmart": 0.98,
+        "target": 0.99,
+        "smiths": 1.25,
+        "albertsons": 1.39,
+        "quantity": 0
+    },
+    {
+        "id": 925,
+        "name": "Barilla Penne",
+        "unit": "16oz box",
+        "walmart": 1.84,
+        "target": 1.89,
+        "smiths": 1.99,
+        "albertsons": 1.99,
+        "quantity": 0
+    },
+    {
+        "id": 926,
+        "name": "Barilla Spaghetti",
+        "unit": "16oz box",
+        "walmart": 1.84,
+        "target": 1.89,
+        "smiths": 1.99,
+        "albertsons": 1.99,
+        "quantity": 0
+    },
+    {
+        "id": 927,
+        "name": "Barilla Rigatoni",
+        "unit": "16oz box",
+        "walmart": 1.84,
+        "target": 1.89,
+        "smiths": 1.99,
+        "albertsons": 1.99,
+        "quantity": 0
+    }
+]

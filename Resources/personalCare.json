@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1000,
+        "name": "Crest Toothpaste",
+        "unit": "value three pack",
+        "walmart": 4.97,
+        "target": 4.99,
+        "smiths": 5.99,
+        "albertsons": 5.29,
+        "quantity": 0
+    },
+    {
+        "id": 1001,
+        "name": "Listerine Mouth Wash",
+        "unit": "per 500mL bottle",
+        "walmart": 6.98,
+        "target": 6.99,
+        "smiths": 7.49,
+        "albertsons": 5.99,
+        "quantity": 0
+    },
+    {
+        "id": 1002,
+        "name": "TheraBreath",
+        "unit": "16floz bottle",
+        "walmart": 7.67,
+        "target": 7.69,
+        "smiths": 9.99,
+        "albertsons": 9.99,
+        "quantity": 0
+    },
+    {
+        "id": 1003,
+        "name": "Q-tips",
+        "unit": "500 count",
+        "walmart": 3.87,
+        "target": 3.89,
+        "smiths": 4.79,
+        "albertsons": 4.49,
+        "quantity": 0
+    },
+    {
+        "id": 1004,
+        "name": "Aquaphor",
+        "unit": "7oz tube",
+        "walmart": 12.97,
+        "target": 12.99,
+        "smiths": 15.99,
+        "albertsons": 17.99,
+        "quantity": 0
+    },
+    {
+        "id": 1005,
+        "name": "eos Lotion",
+        "unit": "16oz bottle",
+        "walmart": 8.98,
+        "target": 9.99,
+        "smiths": 10.99,
+        "albertsons": 11.49,
+        "quantity": 0
+    },
+    {
+        "id": 1006,
+        "name": "Dove Men Body Wash",
+        "unit": "30oz bottle",
+        "walmart": 9.97,
+        "target": 9.99,
+        "smiths": 10.49,
+        "albertsons": 11.99,
+        "quantity": 0
+    },
+    {
+        "id": 1007,
+        "name": "Native Body Wash",
+        "unit": "36oz bottle",
+        "walmart": 14.97,
+        "target": 14.99,
+        "smiths": 13.99,
+        "albertsons": 14.49,
+        "quantity": 0
+    },
+    {
+        "id": 1008,
+        "name": "Old Spice Deodorant",
+        "unit": "per tube",
+        "walmart": 7.97,
+        "target": 7.99,
+        "smiths": 7.99,
+        "albertsons": 9.29,
+        "quantity": 0
+    },
+    {
+        "id": 1009,
+        "name": "Swave Deodorant",
+        "unit": "per tube",
+        "walmart": 1.98,
+        "target": 1.29,
+        "smiths": 1.29,
+        "albertsons": 3.99,
+        "quantity": 0
+    },
+    {
+        "id": 1010,
+        "name": "Soft Soap",
+        "unit": "per 7.5oz bottle",
+        "walmart": 1.24,
+        "target": 1.29,
+        "smiths": 1.59,
+        "albertsons": 2.49,
+        "quantity": 0
+    },
+    {
+        "id": 1011,
+        "name": "Mrs. Meyers Hand Soap",
+        "unit": "per bottle",
+        "walmart": 4.88,
+        "target": 4.89,
+        "smiths": 4.99,
+        "albertsons": 4.99,
+        "quantity": 0
+    }
+]

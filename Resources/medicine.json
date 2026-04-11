@@ -1,0 +1,102 @@
+[
+    {
+        "id": 80,
+        "name": "Tylenol",
+        "unit": "per 24ct",
+        "walmart": 4.47,
+        "target": 4.49,
+        "smiths": 4.49,
+        "albertsons": 5.99,
+        "quantity": 0
+    },
+    {
+        "id": 801,
+        "name": "Ibuprofen",
+        "unit": "per 500",
+        "walmart": 12.7,
+        "target": 8.39,
+        "smiths": 4.59,
+        "albertsons": 16.99,
+        "quantity": 0
+    },
+    {
+        "id": 802,
+        "name": "Advil Tablets",
+        "unit": "per 300",
+        "walmart": 18.12,
+        "target": 18.39,
+        "smiths": 24.99,
+        "albertsons": 23.37,
+        "quantity": 0
+    },
+    {
+        "id": 803,
+        "name": "Pepto Bismol",
+        "unit": "8floz bottle",
+        "walmart": 4.98,
+        "target": 4.99,
+        "smiths": 5.99,
+        "albertsons": 6.99,
+        "quantity": 0
+    },
+    {
+        "id": 804,
+        "name": "DayQuil",
+        "unit": "12floz bottle",
+        "walmart": 9.97,
+        "target": 9.99,
+        "smiths": 11.99,
+        "albertsons": 15.49,
+        "quantity": 0
+    },
+    {
+        "id": 805,
+        "name": "NyQuil",
+        "unit": "12floz bottle",
+        "walmart": 9.97,
+        "target": 9.99,
+        "smiths": 11.99,
+        "albertsons": 15.49,
+        "quantity": 0
+    },
+    {
+        "id": 806,
+        "name": "Zyrtec",
+        "unit": "4floz bottle",
+        "walmart": 13.44,
+        "target": 13.49,
+        "smiths": 15.97,
+        "albertsons": 14.49,
+        "quantity": 0
+    },
+    {
+        "id": 807,
+        "name": "Band-Aid",
+        "unit": "per 30",
+        "walmart": 3.77,
+        "target": 3.79,
+        "smiths": 5.29,
+        "albertsons": 5.19,
+        "quantity": 0
+    },
+    {
+        "id": 808,
+        "name": "Robitussin",
+        "unit": "20 count soft chews",
+        "walmart": 12.49,
+        "target": 12.49,
+        "smiths": 13.99,
+        "albertsons": 13.99,
+        "quantity": 0
+    },
+    {
+        "id": 809,
+        "name": "Theraflu",
+        "unit": "12 ct",
+        "walmart": 13.48,
+        "target": 13.49,
+        "smiths": 14.49,
+        "albertsons": 15.29,
+        "quantity": 0
+    }
+]

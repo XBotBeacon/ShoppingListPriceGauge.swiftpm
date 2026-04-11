@@ -1,0 +1,12 @@
+[
+    {
+        "walmartName": "Walmart",
+        "walmartImage": "walmart",
+        "targetName": "Target",
+        "targetImage": "target",
+        "smithsName": "Smith's",
+        "smithsImage": "smiths",
+        "albertsonsName": "Albertsons",
+        "albertsonsImage": "albertsons"
+    }
+]

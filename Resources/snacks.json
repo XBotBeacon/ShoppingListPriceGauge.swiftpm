@@ -1,0 +1,322 @@
+[
+    {
+        "id": 1200,
+        "name": "Tru Frü",
+        "unit": "per bag",
+        "walmart": 7.27,
+        "target": 7.29,
+        "smiths": 8.49,
+        "albertsons": 6.49,
+        "quantity": 0
+    },
+    {
+        "id": 1201,
+        "name": "Uncrustables",
+        "unit": "per 10ct box",
+        "walmart": 9.48,
+        "target": 9.49,
+        "smiths": 10.99,
+        "albertsons": 10.99,
+        "quantity": 0
+    },
+    {
+        "id": 1202,
+        "name": "Doritos",
+        "unit": "one 9.25oz bag",
+        "walmart": 3.00,
+        "target": 5.19,
+        "smiths": 5.49,
+        "albertsons": 5.79,
+        "quantity": 0
+    },
+    {
+        "id": 1203,
+        "name": "Lays",
+        "unit": "per 8oz bag",
+        "walmart": 3.50,
+        "target": 3.99,
+        "smiths": 3.99,
+        "albertsons": 4.49,
+        "quantity": 0
+    },
+    {
+        "id": 1204,
+        "name": "Pringles Can",
+        "unit": "5.5oz canister",
+        "walmart": 2.00,
+        "target": 2.39,
+        "smiths": 2.50,
+        "albertsons": 2.50,
+        "quantity": 0
+    },
+    {
+        "id": 1205,
+        "name": "Ruffles",
+        "unit": "8.5oz bag",
+        "walmart": 4.48,
+        "target": 4.79,
+        "smiths": 5.99,
+        "albertsons": 5.79,
+        "quantity": 0
+    },
+    {
+        "id": 1206,
+        "name": "Kettle Chips",
+        "unit": "6.5oz bag",
+        "walmart": 3.58,
+        "target": 3.69,
+        "smiths": 3.29,
+        "albertsons": 4.59,
+        "quantity": 0
+    },
+    {
+        "id": 1207,
+        "name": "Cheez-it",
+        "unit": "12.4oz box",
+        "walmart": 3.79,
+        "target": 3.99,
+        "smiths": 3.99,
+        "albertsons": 4.49,
+        "quantity": 0
+    },
+    {
+        "id": 1208,
+        "name": "Veggie Straws",
+        "unit": "2.75oz bag",
+        "walmart": 1.66,
+        "target": 1.29,
+        "smiths": 1.59,
+        "albertsons": 1.75,
+        "quantity": 0
+    },
+    {
+        "id": 1209,
+        "name": "Saltaine Crackers",
+        "unit": "16oz box",
+        "walmart": 3.68,
+        "target": 3.99,
+        "smiths": 2.99,
+        "albertsons": 3.99,
+        "quantity": 0
+    },
+    {
+        "id": 1210,
+        "name": "Ritz Crackers",
+        "unit": "11.8oz box",
+        "walmart": 3.46,
+        "target": 3.89,
+        "smiths": 3.49,
+        "albertsons": 3.99,
+        "quantity": 0
+    },
+    {
+        "id": 1211,
+        "name": "Club Crackers",
+        "unit": "13.7oz container",
+        "walmart": 3.98,
+        "target": 3.99,
+        "smiths": 4.69,
+        "albertsons": 3.50,
+        "quantity": 0
+    },
+    {
+        "id": 1212,
+        "name": "Goldfish",
+        "unit": "8oz bag",
+        "walmart": 2.64,
+        "target": 2.69,
+        "smiths": 2.99,
+        "albertsons": 2.99,
+        "quantity": 0
+    },
+    {
+        "id": 1213,
+        "name": "Oreos",
+        "unit": "family size package",
+        "walmart": 4.88,
+        "target": 4.99,
+        "smiths": 4.79,
+        "albertsons": 4.99,
+        "quantity": 0
+    },
+    {
+        "id": 1214,
+        "name": "Starburst",
+        "unit": "15.6oz bag",
+        "walmart": 4.48,
+        "target": 4.49,
+        "smiths": 4.99,
+        "albertsons": 5.49,
+        "quantity": 0
+    },
+    {
+        "id": 1215,
+        "name": "Kit Kat",
+        "unit": "one bar",
+        "walmart": 1.32,
+        "target": 1.59,
+        "smiths": 1.59,
+        "albertsons": 1.50,
+        "quantity": 0
+    },
+    {
+        "id": 1216,
+        "name": "Reese's",
+        "unit": "10.5oz bag",
+        "walmart": 4.96,
+        "target": 4.69,
+        "smiths": 4.49,
+        "albertsons": 4.99,
+        "quantity": 0
+    },
+    {
+        "id": 1217,
+        "name": "Hershey's",
+        "unit": "one bar",
+        "walmart": 1.32,
+        "target": 1.59,
+        "smiths": 1.59,
+        "albertsons": 1.50,
+        "quantity": 0
+    },
+    {
+        "id": 1218,
+        "name": "Skittles",
+        "unit": "15.6oz bag",
+        "walmart": 4.48,
+        "target": 4.49,
+        "smiths": 4.99,
+        "albertsons": 5.49,
+        "quantity": 0
+    },
+    {
+        "id": 1219,
+        "name": "M&M's",
+        "unit": "one bag",
+        "walmart": 4.92,
+        "target": 5.49,
+        "smiths": 4.99,
+        "albertsons": 4.99,
+        "quantity": 0
+    },
+    {
+        "id": 1220,
+        "name": "Dr Pepper",
+        "unit": "12 pack",
+        "walmart": 7.84,
+        "target": 7.49,
+        "smiths": 10.99,
+        "albertsons": 9.99,
+        "quantity": 0
+    },
+    {
+        "id": 1221,
+        "name": "A&W Root Beer",
+        "unit": "12 pack",
+        "walmart": 7.92,
+        "target": 7.59,
+        "smiths": 10.99,
+        "albertsons": 10.49,
+        "quantity": 0
+    },
+    {
+        "id": 1222,
+        "name": "Sprite",
+        "unit": "12 pack",
+        "walmart": 6.98,
+        "target": 7.99,
+        "smiths": 10.99,
+        "albertsons": 9.99,
+        "quantity": 0
+    },
+    {
+        "id": 1223,
+        "name": "Coca-Cola",
+        "unit": "12 pack",
+        "walmart": 6.98,
+        "target": 7.99,
+        "smiths": 10.99,
+        "albertsons": 9.99,
+        "quantity": 0
+    },
+    {
+        "id": 1224,
+        "name": "Pepsi",
+        "unit": "12 pack",
+        "walmart": 7.68,
+        "target": 7.79,
+        "smiths": 10.99,
+        "albertsons": 10.49,
+        "quantity": 0
+    },
+    {
+        "id": 1225,
+        "name": "Simply Orange Juice",
+        "unit": "52oz bottle",
+        "walmart": 4.48,
+        "target": 4.49,
+        "smiths": 4.49,
+        "albertsons": 5.99,
+        "quantity": 0
+    },
+    {
+        "id": 1226,
+        "name": "Simply Lemonade",
+        "unit": "52oz bottle",
+        "walmart": 2.88,
+        "target": 2.99,
+        "smiths": 3.29,
+        "albertsons": 3.49,
+        "quantity": 0
+    },
+    {
+        "id": 1227,
+        "name": "Gold Peak Tea",
+        "unit": "52oz bottle",
+        "walmart": 2.48,
+        "target": 2.79,
+        "smiths": 2.99,
+        "albertsons": 2.99,
+        "quantity": 0
+    },
+    {
+        "id": 1228,
+        "name": "Arizona Tea",
+        "unit": "per can",
+        "walmart": 0.88,
+        "target": 0.89,
+        "smiths": 0.99,
+        "albertsons": 0.79,
+        "quantity": 0
+    },
+    {
+        "id": 1229,
+        "name": "Dasani Water",
+        "unit": "32 pack",
+        "walmart": 6.98,
+        "target": 7.99,
+        "smiths": 7.99,
+        "albertsons": 7.99,
+        "quantity": 0
+    },
+    {
+        "id": 1230,
+        "name": "Arrowhead Water",
+        "unit": "12 pack",
+        "walmart": 2.68,
+        "target": 2.99,
+        "smiths": 3.99,
+        "albertsons": 3.49,
+        "quantity": 0
+    },
+    {
+        "id": 1231,
+        "name": "Pure Life Water",
+        "unit": "28 pack",
+        "walmart": 5.95,
+        "target": 5.99,
+        "smiths": 4.99,
+        "albertsons": 4.99,
+        "quantity": 0
+    }
+]

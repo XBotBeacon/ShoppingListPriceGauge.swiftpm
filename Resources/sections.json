@@ -1,0 +1,67 @@
+[
+    {
+        "id": 0,
+        "name": "Fruits",
+        "fileName": "fruit.json"
+    },
+    {
+        "id": 1,
+        "name": "Vegetables",
+        "fileName": "vegetables.json"
+    },
+    {
+        "id": 2,
+        "name": "Meats",
+        "fileName": "meat.json"
+    },
+    {
+        "id": 3,
+        "name": "Bread",
+        "fileName": "bread.json"
+    },
+    {
+        "id": 4,
+        "name": "Pantry Items",
+        "fileName": "pantry.json"
+    },
+    {
+        "id": 5,
+        "name": "Snacks",
+        "fileName": "snacks.json"
+    },
+    {
+        "id": 6,
+        "name": "Dairy Items",
+        "fileName": "dairy.json"
+    },
+    {
+        "id": 7,
+        "name": "Cereal",
+        "fileName": "cereal.json"
+    },
+    {
+        "id": 8,
+        "name": "Home Essentials",
+        "fileName": "homeEssentials.json"
+    },
+    {
+        "id": 9,
+        "name": "Personal Care Items",
+        "fileName": "personalCare.json"
+    },
+    {
+        "id": 10,
+        "name": "Pet Food",
+        "fileName": "petFood.json"
+    },
+    {
+        "id": 11,
+        "name": "Medicinal Items",
+        "fileName": "medicine.json"
+    },
+    {
+        "id": 12,
+        "name": "Incontinence",
+        "fileName": "incontinence.json"
+    }
+]

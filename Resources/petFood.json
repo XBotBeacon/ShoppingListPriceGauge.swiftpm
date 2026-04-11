@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1100,
+        "name": "Pedigree Dry Dog Food",
+        "unit": "44 pound bag",
+        "walmart": 29.98,
+        "target": 29.99,
+        "smiths": 29.99,
+        "albertsons": 28.99,
+        "quantity": 0
+    },
+    {
+        "id": 1101,
+        "name": "Iams Dry Dog Food",
+        "unit": "40 pound bag",
+        "walmart": 29.98,
+        "target": 29.99,
+        "smiths": 29.99,
+        "albertsons": 29.99,
+        "quantity": 0
+    },
+    {
+        "id": 1102,
+        "name": "Pedigree Wet Dog Food",
+        "unit": "per 13.2oz can",
+        "walmart": 1.82,
+        "target": 1.89,
+        "smiths": 1.89,
+        "albertsons": 1.89,
+        "quantity": 0
+    },
+    {
+        "id": 1103,
+        "name": "Cesar Wet Dog Food",
+        "unit": "per tray",
+        "walmart": 1.28,
+        "target": 1.29,
+        "smiths": 1.49,
+        "albertsons": 1.49,
+        "quantity": 0
+    },
+    {
+        "id": 1104,
+        "name": "Dog Pads",
+        "unit": "per 100",
+        "walmart": 19.89,
+        "target": 24.29,
+        "smiths": 21.99,
+        "albertsons": 25.99,
+        "quantity": 0
+    },
+    {
+        "id": 1105,
+        "name": "Milk-Bone Biscuits",
+        "unit": "24oz box",
+        "walmart": 3.98,
+        "target": 3.99,
+        "smiths": 4.69,
+        "albertsons": 4.99,
+        "quantity": 0
+    },
+    {
+        "id": 1106,
+        "name": "Meow Mix Dry Cat Food",
+        "unit": "3.15 pound bag",
+        "walmart": 5.72,
+        "target": 5.89,
+        "smiths": 5.69,
+        "albertsons": 7.49,
+        "quantity": 0
+    },
+    {
+        "id": 1107,
+        "name": "Tastefuls Dry Cat Food",
+        "unit": "per 5 pound bag",
+        "walmart": 20.98,
+        "target": 20.99,
+        "smiths": 20.99,
+        "albertsons": 20.99,
+        "quantity": 0
+    },
+    {
+        "id": 1108,
+        "name": "Tastefuls Wet Cat Food",
+        "unit": "12ct variety pack",
+        "walmart": 14.48,
+        "target": 14.79,
+        "smiths": 16.49,
+        "albertsons": 17.49,
+        "quantity": 0
+    }
+]

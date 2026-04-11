@@ -1,0 +1,82 @@
+[
+    {
+        "id": 100,
+        "name": "Fruity Pebbles",
+        "unit": "per 11oz",
+        "walmart": 2.97,
+        "target": 3.49,
+        "smiths": 3.99,
+        "albertsons": 4.99,
+        "quantity": 0
+    },
+    {
+        "id": 101,
+        "name": "Cocoa Pebbles",
+        "unit": "per 11oz",
+        "walmart": 2.97,
+        "target": 2.99,
+        "smiths": 3.99,
+        "albertsons": 4.99,
+        "quantity": 0
+    },
+    {
+        "id": 102,
+        "name": "Special K",
+        "unit": "per 11.4oz",
+        "walmart": 3.98,
+        "target": 3.99,
+        "smiths": 5.49,
+        "albertsons": 5.99,
+        "quantity": 0
+    },
+    {
+        "id": 103,
+        "name": "Cinnamon Toast Crunch",
+        "unit": "per 12oz",
+        "walmart": 2.97,
+        "target": 3.79,
+        "smiths": 4.39,
+        "albertsons": 5.79,
+        "quantity": 0
+    },
+    {
+        "id": 104,
+        "name": "Lucky Charms",
+        "unit": "per 18.6oz",
+        "walmart": 4.93,
+        "target": 5.29,
+        "smiths": 5.99,
+        "albertsons": 5.99,
+        "quantity": 0
+    },
+    {
+        "id": 105,
+        "name": "Cheerios",
+        "unit": "per 18oz",
+        "walmart": 4.93,
+        "target": 5.29,
+        "smiths": 4.99,
+        "albertsons": 5.99,
+        "quantity": 0
+    },
+    {
+        "id": 106,
+        "name": "Frosted Flakes",
+        "unit": "per 12oz",
+        "walmart": 3.98,
+        "target": 3.99,
+        "smiths": 3.99,
+        "albertsons": 4.49,
+        "quantity": 0
+    },
+    {
+        "id": 107,
+        "name": "Raisin Bran",
+        "unit": "per 16.1oz",
+        "walmart": 3.98,
+        "target": 3.99,
+        "smiths": 4.99,
+        "albertsons": 5.99,
+        "quantity": 0
+    }
+]

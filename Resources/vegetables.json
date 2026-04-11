@@ -1,0 +1,322 @@
+[
+    {
+        "id": 1301,
+        "name": "Artichoke",
+        "unit": "per artichoke",
+        "walmart": 2.97,
+        "target": 2.99,
+        "smiths": 3.49,
+        "albertsons": 3.00,
+        "quantity": 0
+    },
+    {
+        "id": 1302,
+        "name": "Asparagus",
+        "unit": "per pound",
+        "walmart": 3.67,
+        "target": 4.99,
+        "smiths": 3.99,
+        "albertsons": 5.99,
+        "quantity": 0
+    },
+    {
+        "id": 1303,
+        "name": "Avocado",
+        "unit": "per avocado",
+        "walmart": 0.96,
+        "target": 0.75,
+        "smiths": 0.50,
+        "albertsons": 1.29,
+        "quantity": 0
+    },
+    {
+        "id": 1304,
+        "name": "Green Beans",
+        "unit": "per pound",
+        "walmart": 2.95,
+        "target": 2.99,
+        "smiths": 2.19,
+        "albertsons": 2.99,
+        "quantity": 0
+    },
+    {
+        "id": 1305,
+        "name": "Broccoli",
+        "unit": "per pound",
+        "walmart": 1.97,
+        "target": 2.49,
+        "smiths": 2.19,
+        "albertsons": 2.49,
+        "quantity": 0
+    },
+    {
+        "id": 1306,
+        "name": "Cabbage",
+        "unit": "per cabbage",
+        "walmart": 2.98,
+        "target": 2.19,
+        "smiths": 2.48,
+        "albertsons": 2.58,
+        "quantity": 0
+    },
+    {
+        "id": 1307,
+        "name": "Carrots",
+        "unit": "per pound",
+        "walmart": 0.98,
+        "target": 1.99,
+        "smiths": 1.69,
+        "albertsons": 0.99,
+        "quantity": 0
+    },
+    {
+        "id": 1308,
+        "name": "Cauliflower",
+        "unit": "per cauliflower",
+        "walmart": 2.97,
+        "target": 3.19,
+        "smiths": 3.55,
+        "albertsons": 4.97,
+        "quantity": 0
+    },
+    {
+        "id": 1309,
+        "name": "Celery",
+        "unit": "per 20oz",
+        "walmart": 2.86,
+        "target": 3.19,
+        "smiths": 2.99,
+        "albertsons": 2.99,
+        "quantity": 0
+    },
+    {
+        "id": 1310,
+        "name": "Corn",
+        "unit": "per cob",
+        "walmart": 0.75,
+        "target": 1.07,
+        "smiths": 1.25,
+        "albertsons": 1.50,
+        "quantity": 0
+    },
+    {
+        "id": 11,
+        "name": "Cucumber",
+        "unit": "per cucumber",
+        "walmart": 0.72,
+        "target": 0.90,
+        "smiths": 0.79,
+        "albertsons": 0.79,
+        "quantity": 0
+    },
+    {
+        "id": 1312,
+        "name": "Eggplant",
+        "unit": "per eggplant",
+        "walmart": 2.23,
+        "target": 2.19,
+        "smiths": 1.49,
+        "albertsons": 2.49,
+        "quantity": 0
+    },
+    {
+        "id": 1313,
+        "name": "Garlic",
+        "unit": "per bulb",
+        "walmart": 0.66,
+        "target": 0.53,
+        "smiths": 0.67,
+        "albertsons": 0.50,
+        "quantity": 0
+    },
+    {
+        "id": 1314,
+        "name": "Ginger",
+        "unit": "peer root",
+        "walmart": 0.97,
+        "target": 1.15,
+        "smiths": 1.56,
+        "albertsons": 1.00,
+        "quantity": 0
+    },
+    {
+        "id": 1315,
+        "name": "Romaine Lettuce",
+        "unit": "per three hearts",
+        "walmart": 3.42,
+        "target": 3.58,
+        "smiths": 2.99,
+        "albertsons": 2.99,
+        "quantity": 0
+    },
+    {
+        "id": 1316,
+        "name": "Cantaloupe",
+        "unit": "per cantaloupe",
+        "walmart": 3.12,
+        "target": 3.39,
+        "smiths": 3.49,
+        "albertsons": 3.99,
+        "quantity": 0
+    },
+    {
+        "id": 1317,
+        "name": "Mushroom",
+        "unit": "per 8oz",
+        "walmart": 2.08,
+        "target": 2.29,
+        "smiths": 1.99,
+        "albertsons": 2.49,
+        "quantity": 0
+    },
+    {
+        "id": 1318,
+        "name": "Onion",
+        "unit": "per onion",
+        "walmart": 0.92,
+        "target": 0.95,
+        "smiths": 0.60,
+        "albertsons": 0.74,
+        "quantity": 0
+    },
+    {
+        "id": 1319,
+        "name": "Peas",
+        "unit": "per 12oz",
+        "walmart": 1.09,
+        "target": 0.99,
+        "smiths": 1.25,
+        "albertsons": 1.69,
+        "quantity": 0
+    },
+    {
+        "id": 1320,
+        "name": "Bell Pepper",
+        "unit": "per bell pepper",
+        "walmart": 0.86,
+        "target": 0.99,
+        "smiths": 0.99,
+        "albertsons": 1.49,
+        "quantity": 0
+    },
+    {
+        "id": 1321,
+        "name": "Russet Potatoes",
+        "unit": "per potato",
+        "walmart": 0.75,
+        "target": 0.75,
+        "smiths": 0.59,
+        "albertsons": 0.99,
+        "quantity": 0
+    },
+    {
+        "id": 1322,
+        "name": "Radish",
+        "unit": "per bunch",
+        "walmart": 1.47,
+        "target": 1.39,
+        "smiths": 1.49,
+        "albertsons": 1.29,
+        "quantity": 0
+    },
+    {
+        "id": 1323,
+        "name": "Spinach",
+        "unit": "per 10oz",
+        "walmart": 1.98,
+        "target": 1.99,
+        "smiths": 2.29,
+        "albertsons": 2.49,
+        "quantity": 0
+    },
+    {
+        "id": 1324,
+        "name": "Roma Tomato",
+        "unit": "per pound",
+        "walmart": 1.28,
+        "target": 1.19,
+        "smiths": 0.99,
+        "albertsons": 1.99,
+        "quantity": 0
+    },
+    {
+        "id": 1325,
+        "name": "Yam",
+        "unit": "per yam",
+        "walmart": 1.72,
+        "target": 1.50,
+        "smiths": 1.34,
+        "albertsons": 1.99,
+        "quantity": 0
+    },
+    {
+        "id": 1326,
+        "name": "Chives",
+        "unit": "per half ounce",
+        "walmart": 1.78,
+        "target": 2.69,
+        "smiths": 2.49,
+        "albertsons": 2.50,
+        "quantity": 0
+    },
+    {
+        "id": 1327,
+        "name": "Thyme",
+        "unit": "per half ounce",
+        "walmart": 1.78,
+        "target": 1.99,
+        "smiths": 2.49,
+        "albertsons": 2.50,
+        "quantity": 0
+    },
+    {
+        "id": 1328,
+        "name": "Parsley",
+        "unit": "per half ounce",
+        "walmart": 1.78,
+        "target": 2.39,
+        "smiths": 2.49,
+        "albertsons": 2.50,
+        "quantity": 0
+    },
+    {
+        "id": 1329,
+        "name": "Cilantro",
+        "unit": "per bunch",
+        "walmart": 0.68,
+        "target": 0.65,
+        "smiths": 0.59,
+        "albertsons": 0.99,
+        "quantity": 0
+    },
+    {
+        "id": 1330,
+        "name": "Basil",
+        "unit": "per half ounce",
+        "walmart": 1.78,
+        "target": 2.19,
+        "smiths": 2.49,
+        "albertsons": 1.49,
+        "quantity": 0
+    },
+    {
+        "id": 1331,
+        "name": "Oregano Leaves",
+        "unit": "per shaker",
+        "walmart": 1.12,
+        "target": 0.99,
+        "smiths": 1.25,
+        "albertsons": 2.50,
+        "quantity": 0
+    },
+    {
+        "id": 1332,
+        "name": "Dill",
+        "unit": "per half ounce",
+        "walmart": 1.78,
+        "target": 2.49,
+        "smiths": 2.49,
+        "albertsons": 2.50,
+        "quantity": 0
+    }
+]
